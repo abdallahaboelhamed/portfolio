@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdallah ERP consultant</title>
+<meta name="claude:search" content="Bilingual English and Arabic portfolio website of a techno-functional ERP consultant for Odoo and ERPNext, in a black and gold identity with a flag language switch. The opening shows an animated sales order moving through credit check and finance approval. Visitors read industry implementations, case studies, a one-line index of every module and links to every code repository.">
+<meta name="description" content="Techno-functional ERP consultant: Odoo and ERPNext implementation, customization, migration and training.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--blk:#0b0b0c;--blk2:#17171a;--gold:#e0b43a;--gold2:#f3cf5f;--goldtxt:light-dark(#7a5a00,#e0b43a);--bg:light-dark(#ffffff,#111113);--soft:light-dark(#f4f4f2,#18181b);--ink:light-dark(#121214,#eeeeef);--mute:light-dark(#55575e,#a3a5ad);--rule:light-dark(#e2e2de,#2a2a2f);--ok:#2f9e5b;--bad:#e5484d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.15;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+p{margin:0}a{color:inherit}img{max-width:100%}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:40em;margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--blk)}
+.btn.gold:hover{background:var(--gold2)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--blk);color:#fff;border-bottom:1px solid #26262a}
+nav .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none;margin-inline-end:auto}
+.mark{width:34px;height:34px;border-radius:9px;background:var(--gold);color:var(--blk);display:grid;place-items:center;font-weight:700;font-size:18px}
+nav .links{display:flex;gap:2px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:10px 11px;color:#c9c9cf;font-size:15px}
+nav .links a:hover{color:var(--gold)}
+.langs{display:flex;background:#1f1f23;border-radius:999px;padding:3px;flex:none}
+.langs button{display:flex;align-items:center;gap:7px;min-height:40px;padding:0 12px;border:0;border-radius:999px;background:none;color:#c9c9cf;font:600 14px "IBM Plex Sans Arabic",system-ui,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.langs button[aria-pressed=true]{background:var(--gold);color:var(--blk)}
+.langs svg{width:22px;height:15px;border-radius:2px;flex:none;box-shadow:0 0 0 1px rgb(255 255 255/.25)}
+@media(max-width:900px){nav .links a.opt{display:none}}
+@media(max-width:480px){nav .links{display:none}.langs button span{display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#home"><span class="mark">A</span><span data-ar="عبدالله">Abdallah</span></a>
+    <div class="links">
+      <a href="#industries" class="opt" data-ar="القطاعات">Industries</a>
+      <a href="#work" data-ar="المشاريع">Projects</a>
+      <a href="#modules" class="opt" data-ar="الموديولات">Modules</a>
+      <a href="#repos" class="opt" data-ar="الكود">Code</a>
+      <a href="#contact" data-ar="تواصل">Contact</a>
+    </div>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" id="l-en" aria-pressed="true" lang="en"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uk1"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="uk2"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk1)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#uk2)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span>EN</span></button>
+      <button type="button" id="l-ar" aria-pressed="false" lang="ar"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#006c35"/><path d="M7 7.6c1.6-1.4 2.6.9 4.3-.3s2.6.9 4.3-.3 2.6.9 4.3-.3 2.2.6 3.1.1" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M6.5 12.6h16.2l1.8-.7-1.8-.7H6.5z" fill="#fff"/><path d="M8 11.2v2.8" stroke="#fff" stroke-width="1"/></svg><span>عربي</span></button>
+    </div>
+  </div>
+</nav>
+
+<main id="home-view">
+
+<style>
+.hero{background:var(--blk);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 20%,rgb(224 180 58/.18),transparent 60%),radial-gradient(40% 50% at 0% 100%,rgb(224 180 58/.08),transparent 60%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.who{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.avatar{width:66px;height:66px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--gold);background:var(--gold);color:var(--blk);display:grid;place-items:center;font-weight:700;font-size:26px}
+.who small{display:block;color:#a9a9b1;font-size:15px}
+.avail{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;color:var(--gold);margin-bottom:16px}
+.avail i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgb(47 158 91/.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgb(47 158 91/0)}100%{box-shadow:0 0 0 0 rgb(47 158 91/0)}}
+.hero h1{font-size:clamp(36px,5vw,60px);margin-bottom:18px}
+.hero .lede{color:#c4c4cb;font-size:18px;max-width:32em;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .btn.ghost{color:#fff}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(20px,3vw,44px);margin-top:36px;padding-top:24px;border-top:1px solid #2a2a2f}
+.stats b{display:block;font-size:34px;line-height:1;color:var(--gold)}
+.stats span{color:#a9a9b1;font-size:14px}
+.so{background:#fff;color:#16161a;border-radius:14px;box-shadow:0 30px 80px -30px rgb(0 0 0/.8),0 0 0 1px rgb(224 180 58/.35);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;overflow:hidden}
+.so-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:12px 16px;background:#f5f5f3;border-bottom:1px solid #e5e5e1}
+.so-act{padding:7px 14px;border-radius:6px;font-weight:600;font-size:13px;background:#16161a;color:#fff;transition:background .3s,color .3s}
+.so-act.go{background:var(--gold);color:#16161a}
+.stg{display:flex}
+.stg span{padding:5px 11px;font-size:12px;color:#6b6b73;border:1px solid #dcdcd7;margin-inline-start:-1px;transition:background .35s,color .35s}
+.stg span.on{background:#16161a;border-color:#16161a;color:var(--gold)}
+.so-b{padding:16px}
+.so-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.so-h b{font-size:22px}
+.smart{display:flex;align-items:center;gap:6px;border:1px solid #dcdcd7;border-radius:6px;padding:5px 10px;font-weight:600;font-size:13px}
+.smart em{font-style:normal;color:#7a5a00;min-width:1ch;display:inline-block}
+.r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);padding:8px 0;border-bottom:1px solid #ececea}
+.r span{color:#6b6b73}
+.r b{transition:color .3s}
+.r.bad b{color:var(--bad)}
+.meter{height:8px;border-radius:4px;background:#ececea;margin:10px 0 4px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--gold);border-radius:4px;transition:width 1s ease,background .3s}
+.meter.over i{background:var(--bad)}
+.mlab{display:flex;justify-content:space-between;font-size:12px;color:#6b6b73}
+.toast{margin-top:12px;padding:10px 12px;border-radius:8px;background:#16161a;color:#fff;font-size:13px;display:flex;gap:8px;align-items:center;min-height:42px}
+.toast i{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+.cap{margin-top:10px;font-size:13px;color:#8c8c95}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="home">
+  <div class="wrap">
+    <div>
+      <div class="who">
+        <img class="avatar" id="avatar" src="https://avatars.githubusercontent.com/u/83234683?v=4" alt="Abdallah" width="66" height="66">
+        <div><strong data-ar="عبدالله">Abdallah</strong><small data-ar="الرياض، المملكة العربية السعودية">Riyadh, Saudi Arabia</small></div>
+      </div>
+      <div class="avail"><i></i><span data-ar="متاح لمشاريع العمل الحر">Open for freelance projects</span></div>
+      <h1 data-ar="مستشار ERP فني ووظيفي لأودو و ERPNext">Techno-functional ERP consultant for Odoo &amp; ERPNext</h1>
+      <p class="lede" data-ar="أحوّل طريقة بيع الشركة وشرائها وتصنيعها ومحاسبتها إلى نظام ERP يعمل فعلاً: من جمع المتطلبات والإعداد إلى الموديولات المخصصة والتشغيل والتدريب.">I turn how a company sells, buys, makes and accounts into an ERP that actually works: from requirements and configuration to custom modules, go-live and training.</p>
+      <div class="cta">
+        <a class="btn gold" href="#work" data-ar="شاهد الأعمال">See the work</a>
+        <a class="btn ghost" href="#contact" data-ar="تواصل معي">Get in touch</a>
+      </div>
+      <div class="stats">
+        <div><b>2</b><span data-ar="منصتا ERP">ERP platforms</span></div>
+        <div><b>5</b><span data-ar="قطاعات">industries</span></div>
+        <div><b>8</b><span data-ar="موديولات موثقة">modules documented</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="so" id="so" aria-label="Animated example: a sales order over the customer's credit limit waits for finance approval, then is confirmed and its journal entries appear.">
+        <div class="so-top">
+          <span class="so-act" id="so-act" data-ar="اعتماد عرض السعر">Approve quotation</span>
+          <div class="stg" id="stg"><span class="on" data-ar="عرض سعر">Quotation</span><span data-ar="موافقة المالية">Finance approval</span><span data-ar="أمر بيع">Sales order</span></div>
+        </div>
+        <div class="so-b">
+          <div class="so-h"><b>S00418</b><span class="smart"><em id="je">0</em> <span data-ar="قيود يومية">Journal entries</span></span></div>
+          <div class="r"><span data-ar="العميل">Customer</span><b data-ar="عميل تجريبي">Sample customer</b></div>
+          <div class="r"><span data-ar="الحد الائتماني">Credit limit</span><b data-ar="50,000 ر.س">SAR 50,000</b></div>
+          <div class="r" id="tot-row"><span data-ar="إجمالي الطلب">Order total</span><b data-ar="62,400 ر.س">SAR 62,400</b></div>
+          <div class="meter" id="meter"><i></i></div>
+          <div class="mlab"><span data-ar="استخدام الحد الائتماني">Credit used</span><span id="pct">0%</span></div>
+          <div class="toast"><i></i><span id="msg"></span></div>
+        </div>
+      </div>
+      <p class="cap" data-ar="مثال متحرك ببيانات تجريبية، من موديول موافقة الحد الائتماني.">Animated example with sample data, from the credit limit approval module.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.svc div{background:var(--soft);border-radius:14px;padding:22px;border-top:4px solid var(--gold);transition:transform .2s}
+.svc div:hover{transform:translateY(-4px)}
+.svc h3{font-size:20px;margin-bottom:6px}
+.svc p{color:var(--mute);font-size:16px}
+.plats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.plat{background:var(--blk);color:#fff;border-radius:14px;padding:24px}
+.plat h3{font-size:26px}
+.plat .v{color:var(--gold);font-weight:600;margin:2px 0 10px}
+.plat p{color:#c4c4cb;font-size:16px}
+.skills{margin-top:22px;color:var(--mute);font-size:16px}
+.skills b{color:var(--ink)}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc,.plats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about">
+  <div class="wrap">
+    <h2 data-ar="العمل أولاً، ثم الكود">Business first, then the code</h2>
+    <p class="lead" data-ar="أعمل على جانبي المشروع: أجلس مع فرق المالية والمبيعات والإنتاج لأفهم طريقة عملهم، ثم أضبط النظام وأبني ما لا تغطيه الإعدادات. معظم عملي لشركات في المملكة العربية السعودية.">I work on both sides of the project: I sit with finance, sales and production to understand how they work, then configure the system and build what configuration can't. Most of my work is for companies in Saudi Arabia.</p>
+    <div class="svc">
+      <div><h3 data-ar="التطبيق">Implementation</h3><p data-ar="جمع المتطلبات، ورسم الإجراءات، والإعداد، وخطة التشغيل.">Requirements, process mapping, configuration and go-live plan.</p></div>
+      <div><h3 data-ar="التخصيص">Customization</h3><p data-ar="موديولات مخصصة، ومسارات موافقات، وتقارير، ونماذج طباعة.">Custom modules, approval workflows, reports and print formats.</p></div>
+      <div><h3 data-ar="ترحيل البيانات">Data migration</h3><p data-ar="العملاء والأصناف والأرصدة من الأنظمة القديمة وملفات الإكسل.">Customers, items and balances from old systems and spreadsheets.</p></div>
+      <div><h3 data-ar="التدريب والدعم">Training &amp; support</h3><p data-ar="أدلة مستخدم بالعربية والإنجليزية، وتدريب، ودعم بعد التشغيل.">Arabic and English user guides, training and post-go-live support.</p></div>
+    </div>
+    <div class="plats">
+      <div class="plat"><h3 data-ar="أودو">Odoo</h3><p class="v">17 · 18 · 19 · 20</p><p data-ar="المبيعات، المشتريات، المخزون، التصنيع، المحاسبة، إدارة العملاء، الأسطول">Sales, Purchase, Inventory, Manufacturing, Accounting, CRM, Fleet</p></div>
+      <div class="plat"><h3>ERPNext</h3><p class="v">v15 · v16</p><p data-ar="المبيعات، المشتريات، المخزون، التصنيع، الحسابات">Selling, Buying, Stock, Manufacturing, Accounts</p></div>
+    </div>
+    <p class="skills"><b data-ar="تقنياً:">Technical:</b> Python · Odoo ORM · Frappe · PostgreSQL · XML / QWeb · OWL · Jinja · JavaScript · Git</p>
+  </div>
+</section>
+
+<style>
+#industries{background:var(--blk);color:#fff}
+#industries .lead{color:#b9b9c0}
+.ind{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.ic{background:var(--blk2);border:1px solid #2a2a2f;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s}
+.ic:hover{border-color:var(--gold);transform:translateY(-4px)}
+.ic svg{width:44px;height:44px}
+.ic h3{font-size:22px}
+.ic .by{font-size:14px;color:#9d9da5}
+.ic ul{margin:0;padding-inline-start:18px;display:grid;gap:5px;color:#d4d4da;font-size:15.5px}
+.ic li::marker{color:var(--gold)}
+.ic .did{margin-top:auto;padding-top:12px;border-top:1px solid #2a2a2f;font-size:15px;color:#d4d4da}
+.ic .did b{color:var(--gold)}
+@media(max-width:980px){.ind{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="industries">
+  <div class="wrap">
+    <h2 data-ar="تطبيقات أودو 19 نفذتها لشركات">Odoo 19 apps I implemented for companies</h2>
+    <p class="lead" data-ar="ثلاثة تطبيقات قطاعية جاهزة نفذتها لشركات عملاء: تثبيت وإعداد على أودو 19، وبيانات تجريبية، وأدلة مستخدم بالعربية والإنجليزية. التطبيقات نفسها ملك الشركات المطورة لها.">Three ready-made industry apps I implemented for client companies: installation and configuration on Odoo 19, demo data, and Arabic and English user guides. The apps themselves belong to their publishers.</p>
+    <div class="ind" id="ind"></div>
+  </div>
+</section>
+
+<style>
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin:24px 0}
+.filters button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);font:500 15px "IBM Plex Sans Arabic",system-ui,sans-serif;cursor:pointer;transition:all .15s}
+.filters button[aria-pressed=true]{background:var(--blk);border-color:var(--blk);color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:10px;background:var(--soft);border-radius:16px;padding:24px;text-decoration:none;border:2px solid transparent;transition:border-color .2s,transform .2s;animation:rise .4s both}
+.card:hover{border-color:var(--gold);transform:translateY(-4px)}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.card .meta{font-size:14px;color:var(--goldtxt);font-weight:600}
+.card h3{font-size:21px}
+.card p{color:var(--mute);font-size:16px}
+.card .more{margin-top:auto;font-weight:600}
+</style>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2 data-ar="المشاريع">Projects</h2>
+    <p class="lead" data-ar="كل حالة تبدأ من مشكلة العمل، ثم ما بنيته وكيف تسير الدورة.">Each case starts from the business problem, then what I built and how the flow runs.</p>
+    <div class="filters" id="filters"></div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<style>
+#modules{background:var(--soft)}
+.mods{margin-top:30px;display:grid;gap:10px}
+.mod{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) auto;gap:8px 20px;align-items:center;background:var(--bg);border-radius:12px;padding:16px 20px;border-inline-start:5px solid var(--gold)}
+.mod code{font:600 14px ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.mod small{display:block;color:var(--mute);font-size:13px}
+.mod p{font-size:16px}
+.st{font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--blk);color:var(--gold);white-space:nowrap}
+.st.port{background:var(--gold);color:var(--blk)}
+.st.impl{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+@media(max-width:760px){.mod{grid-template-columns:minmax(0,1fr)}.st{justify-self:start}}
+</style>
+<section class="band" id="modules">
+  <div class="wrap">
+    <h2 data-ar="كل موديول في سطر">Every module in one line</h2>
+    <p class="lead" data-ar="ماذا يفعل كل موديول، وما كان دوري فيه.">What each module does, and what my part was.</p>
+    <div class="mods" id="mods"></div>
+  </div>
+</section>
+
+<style>
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:30px}
+.repo{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:14px;border:2px solid var(--rule);text-decoration:none;transition:border-color .2s,transform .2s}
+.repo:hover{border-color:var(--gold);transform:translateY(-3px)}
+.repo b{display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
+.repo b svg{width:18px;height:18px;flex:none}
+.repo p{color:var(--mute);font-size:15px}
+.repo span{margin-top:auto;font-size:14px;font-weight:600;color:var(--goldtxt)}
+.repo.all{background:var(--blk);color:#fff;border-color:var(--blk)}
+.repo.all p{color:#b9b9c0}.repo.all span{color:var(--gold)}
+</style>
+<section class="band" id="repos">
+  <div class="wrap">
+    <h2 data-ar="كل المستودعات">All repositories</h2>
+    <p class="lead" data-ar="الكود العام على GitHub. افتح أي مستودع لترى الموديولات.">Public code on GitHub. Open any repository to see the modules.</p>
+    <div class="repos" id="repo-list"></div>
+  </div>
+</section>
+
+</main>
+
+<style>
+#project-view{display:none}
+body.detail #home-view{display:none}
+body.detail #project-view{display:block}
+.back{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--mute);margin-bottom:8px}
+.ph .meta{color:var(--goldtxt);font-weight:600;font-size:15px}
+.ph h1{font-size:clamp(30px,4.2vw,48px);margin:10px 0 16px;max-width:22em}
+.ph .sum{font-size:19px;color:var(--mute);max-width:40em}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,32px);margin-top:36px}
+.pg>div{background:var(--soft);border-radius:16px;padding:24px}
+.pg h2{font-size:22px;margin-bottom:12px}
+.pg ul{margin:0;padding-inline-start:20px;display:grid;gap:8px}
+.pg li::marker{color:var(--gold)}
+.flow{margin-top:36px}
+.flow h2{font-size:22px;margin-bottom:16px}
+.steps{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(130px,1fr);padding:0;margin:0;list-style:none;overflow-x:auto}
+.steps li{padding-inline-end:14px}
+.steps li::before{content:"";display:block;height:6px;background:var(--ink);margin-bottom:12px}
+.steps li:last-child::before{background:var(--gold)}
+.steps b{display:block}
+.steps span{color:var(--mute);font-size:15px}
+.tech{margin-top:30px;padding:18px 20px;background:var(--blk);color:#d4d4da;border-radius:12px;font-size:16px}
+.tech b{display:block;color:var(--gold);margin-bottom:4px}
+.pl{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.pl .btn:not(.gold){color:var(--ink)}
+@media(max-width:820px){.pg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="project-view"><div class="wrap" id="project"></div></section>
+
+<style>
+footer{background:var(--blk);color:#fff}
+footer h2{max-width:16em}
+footer .lead{color:#b9b9c0;margin-bottom:28px}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.contacts a{display:block;background:var(--blk2);border:1px solid #2a2a2f;border-radius:14px;padding:18px 20px;text-decoration:none;transition:border-color .2s}
+.contacts a:hover{border-color:var(--gold)}
+.contacts small{display:block;color:var(--gold);font-size:14px;font-weight:600}
+.contacts span{overflow-wrap:anywhere}
+.fine{margin-top:34px;font-size:14px;color:#8c8c95}
+</style>
+<footer class="band" id="contact">
+  <div class="wrap">
+    <h2 data-ar="أخبرني كيف يعمل فريقك اليوم.">Tell me how your team works today.</h2>
+    <p class="lead" data-ar="وسأخبرك بصراحة ما يمكن أن يقدمه أودو أو ERPNext، وما الذي يتطلبه ذلك.">I'll tell you honestly what Odoo or ERPNext can do about it, and what it will take.</p>
+    <div class="contacts" id="contacts">
+      <a href="mailto:engabdallah010@gmail.com"><small data-ar="البريد الإلكتروني">Email</small><span>engabdallah010@gmail.com</span></a>
+      <a href="https://wa.me/966563515363" target="_blank" rel="noopener"><small data-ar="واتساب">WhatsApp</small><span dir="ltr">+966 56 351 5363</span></a>
+      <a href="https://linkedin.com/in/abdallah-el-badawy" target="_blank" rel="noopener"><small data-ar="لينكد إن">LinkedIn</small><span>abdallah-el-badawy</span></a>
+      <a href="https://github.com/abdallahaboelhamed" target="_blank" rel="noopener"><small data-ar="جيت هب">GitHub</small><span>abdallahaboelhamed</span></a>
+    </div>
+    <p class="fine" data-ar="© 2026 عبدالله · الرياض، المملكة العربية السعودية">© 2026 Abdallah · Riyadh, Saudi Arabia</p>
+  </div>
+</footer>
+
+<script>
+{
+const GH='https://github.com/abdallahaboelhamed/';
+const P=[
+ {id:'electrical-works',title:'Electrical and street-light works, ported from ERPNext to Odoo 19',platform:'Odoo',tags:[['Odoo 19',''],['ERPNext → Odoo','b'],['Field service','a'],['Accounting','g']],
+  sum:'Runs an electrical and street-light pole contractor end to end on Odoo 19: tasks from the client platform, field work orders with photos, monthly statements, hired equipment, tools and technician incentives.',
+  problem:['A field contractor receives hundreds of maintenance tasks from the client platform and must close them within the SLA, with proof.','Billing, hired equipment, tools held by workers and technician pay were tracked apart from the field work.','The process already existed as an ERPNext app; it had to run on Odoo 19.'],
+  solution:['Operation contracts with rate lists per task type, importable from Excel, by Saudi region and city.','Task intake and import from the client platform, then work orders for technician teams with before and after photos.','Work statements per period with a client approval step, reversals and the customer invoice created from them.','Hire agreements, hire requests and daily sheets for rented equipment and labour, reconciled against supplier bills.','Tool stores, kits, movements and a custody ledger per worker; material issues; monthly technician clearance.','Production incentives that pay only for tasks the client accepted, optionally only those closed within SLA.','A readiness check for missing or expiring documents of technicians, vehicles and suppliers.','Reports: SLA compliance by district, hire spend by supplier, unallocated cost, tool balance and custody, plus printable documents and a full Arabic translation.'],
+  steps:[['Contract','Rates per task type'],['Task intake','From the client platform'],['Work order','Team, photos, SLA'],['Statement','Client approval'],['Invoice','Billed to the client']],
+  tech:'Custom Odoo 19 app on mail, hr, fleet, product and account: about 3,700 lines of Python across 50+ models, wizards, SQL reports, scheduled actions, security groups, QWeb print reports and an Arabic .po file. Port of the MIT-licensed ERPNext app electrical_works.',
+  repo:''},
+ {id:'trucki',title:'Trucki: heavy truck transport, ported from ERPNext to Odoo 19',platform:'Odoo',tags:[['Odoo 19',''],['ERPNext → Odoo','b'],['Fleet','a'],['Accounting','g']],
+  sum:'A full transport-operations app rebuilt on Odoo 19 from the ERPNext Trucki app: contracts, trips, fuel, weighbridge and the margin of every trip.',
+  problem:['A heavy-transport company needs to price by route and weight, run trips, and know what each trip actually earned.','Trucki covered this on ERPNext; there was no equivalent to run the same business on Odoo 19.'],
+  solution:['Customer contracts and price lists hold the agreed rate per route, optionally per trailer type, with weighbridge and demurrage rules.','Trip orders hold the customer\'s request; each trip is one truck head with its attached trailer and driver, with its own workflow.','Trip expenses, fuel logs, weighbridge logs, driver advances and cargo claims all link back to the trip.','Revenue, cost and margin are computed on each trip from the rate, the chargeable weight, demurrage and confirmed costs.','Built on Odoo Fleet: truck heads, trailers, head/trailer attach records, drivers, tyres, documents and breakdowns.','Operator and manager roles, auto-numbered documents, an operations dashboard, a demo data loader and a full Arabic translation.'],
+  steps:[['Contract','Rate per route'],['Trip order','Customer request'],['Trip','Truck, trailer, driver'],['Costs','Fuel, expenses, weighbridge'],['Margin','Revenue minus cost']],
+  tech:'Custom Odoo 19 app on fleet, contacts, mail and account: around 2,000 lines of code, a dashboard, sequences, scheduled actions, security groups, Arabic .po file.',
+  repo:''},
+ {id:'industry-rollouts',title:'Odoo 19 rollouts for four industries',platform:'Odoo',tags:[['Odoo 19',''],['Implementation','b'],['Documentation','g']],
+  sum:'Set up and documented ready-made Odoo 19 industry apps for hospitals, construction, real estate and truck transport, with bilingual user guides and demo data.',
+  problem:['Industry apps from the Odoo ecosystem install in minutes but are hard for a client to evaluate or adopt: empty databases, no guide in Arabic, unclear workflows.'],
+  solution:['Installed and configured the apps on an Odoo 19 server: Hospital Management and Construction Management by TechKhedut, Real Estate by Terabits Technolab, and my own Trucki port.','Wrote end-user guides in Arabic and English that walk staff through each app\'s real screens and workflows, and say plainly where a behaviour is unclear.','Wrote repeatable demo-data scripts that fill a database with realistic patients, projects, properties and trips, so a client can see the system working from day one.'],
+  steps:[['Install','Odoo 19 server'],['Configure','Per industry'],['Demo data','Scripted, repeatable'],['Guides','Arabic & English']],
+  tech:'Third-party apps are the property of their authors (OPL-1 licence) and are not published here. My part: setup, configuration, Python demo-data scripts run through the Odoo shell, and the user guides.',
+  repo:''},
+ {id:'credit-limit-approval',title:'Credit limit approval for sales orders',platform:'Odoo',tags:[['Odoo',''],['Sales','b'],['Accounting','g']],
+  sum:'Quotations that go over a customer\'s credit limit stop and wait for the finance team, instead of being confirmed and shipped.',
+  problem:['Sales could confirm orders for customers who had already used up their credit.','Finance only found out after delivery, when the money was already at risk.','There was no record of who allowed an order over the limit.'],
+  solution:['When a quotation is saved, its total is checked against the customer\'s credit limit.','If it is over, the order moves to a new Finance Approval state and cannot be confirmed by sales.','A finance user reviews it and presses Approve Quotation, which confirms the order.','Orders within the limit go through the normal flow with no extra step.'],
+  steps:[['Quotation','Sales creates the order'],['Credit check','Total vs. credit limit'],['Finance approval','Only if over the limit'],['Confirmed','Approved by finance']],
+  tech:'Inherits sale.order: adds a finance_approval state, overrides create and action_confirm, approval button in the form view.',
+  repo:'Customer-Credit-Limit-Check-Amount'},
+ {id:'customer-approval',title:'New customers approved by finance',platform:'Odoo',tags:[['Odoo',''],['Contacts','a'],['Accounting','g']],
+  sum:'New customers and vendors stay inactive until the finance team checks and confirms them, so nobody trades with an unchecked account.',
+  problem:['Anyone could create a customer and start selling to them right away.','Finance had no say over which accounts were opened.'],
+  solution:['New contacts start in a Finance Approval state and stay archived.','Accounting managers are added as followers automatically and get notified.','Only users in the accounting manager group can press Confirm Customer / Vendor or unarchive a contact.'],
+  steps:[['New contact','Created by sales or purchasing'],['Finance approval','Inactive, finance notified'],['Confirmed','Activated by finance']],
+  tech:'Inherits res.partner: approval state, access check on the accounting manager group, override of the archive toggle.',
+  repo:'some_tasks'},
+ {id:'mrp-journal-entries',title:'Journal entries from manufacturing orders',platform:'Odoo',tags:[['Odoo',''],['Manufacturing','b'],['Accounting','g']],
+  sum:'A smart button on manufacturing orders and operations opens the related journal entries in one click, with a count on the button.',
+  problem:['Accountants had to search journal entries by reference to see what a manufacturing order cost.','Production and finance were looking at the same order from two places.'],
+  solution:['A smart button on the manufacturing order shows how many journal entries it has.','The same button on manufacturing operations finds the related order and opens its entries.','If nothing is posted yet, the user gets a clear message instead of an empty list.'],
+  steps:[['Operation','Production step'],['Manufacturing order','Matched by origin'],['Journal entries','Matched by reference']],
+  tech:'Inherits mrp.production and a manufacturing operation model; computed counts and window actions filtered on account.move.',
+  repo:'some_tasks'},
+ {id:'sales-order-lines',title:'Sales order lines and quotation report',platform:'Odoo',tags:[['Odoo',''],['Sales','b'],['Reports','a']],
+  sum:'Order lines tuned to how the sales team quotes: numbered lines, protected cost and price fields, and a product image on the printed quotation.',
+  problem:['Salespeople could change prices and costs they shouldn\'t touch.','Printed quotations lacked line numbers and product pictures customers asked for.','New customers were created without a salesperson, country or city.'],
+  solution:['Lines get a serial number automatically, continuing from the last one.','Cost, estimated cost, unit price and taxes are read-only unless the user is in a dedicated group.','Each line can carry its own image, falling back to the product image on the quotation PDF.','New customers default to the current user as salesperson and to the user\'s country and city.','Choosing a team leader on a sales team assigns that user to the team.'],
+  steps:[['Customer','Defaults filled in'],['Order lines','Numbered, fields protected'],['Quotation PDF','With line images']],
+  tech:'Inherits sale.order.line, res.partner and crm.team; security group, field access in fields_get, QWeb report template.',
+  repo:'custom_edit_tasks'}
+];
+const AR={
+ tags:{'Accounting':'المحاسبة','Contacts':'جهات الاتصال','Documentation':'التوثيق','ERPNext → Odoo':'من ERPNext إلى أودو','Fleet':'الأسطول','Implementation':'التطبيق','Manufacturing':'التصنيع','Odoo 19':'أودو 19','Odoo':'أودو','Reports':'التقارير','Sales':'المبيعات','All':'الكل','Field service':'الأعمال الميدانية'},
+ ui:{back:'→ كل المشاريع',prob:'المشكلة',built:'ما بنيته',flow:'كيف تسير الدورة',hood:'من الداخل',code:'عرض الكود على GitHub',demo:'اطلب عرضاً تجريبياً',similar:'ناقش مشروعاً مشابهاً',more:'اقرأ الحالة ←'},
+ p:{
+ 'electrical-works':{title:'الأعمال الكهربائية وأعمدة الإنارة، منقول من ERPNext إلى أودو 19',
+  sum:'تشغيل مقاول أعمال كهربائية وأعمدة إنارة بالكامل على أودو 19: البلاغات من منصة العميل، وأوامر العمل الميدانية بالصور، والمستخلصات الشهرية، والمعدات المستأجرة، والعُدد، وحوافز الفنيين.',
+  problem:['المقاول الميداني يستقبل مئات بلاغات الصيانة من منصة العميل، وعليه إغلاقها خلال مدة الـ SLA مع إثبات.','الفوترة والمعدات المستأجرة والعُدد التي بعهدة العمال ورواتب الفنيين كانت تُتابع بعيداً عن العمل الميداني.','كانت هذه الدورة موجودة كتطبيق على ERPNext، وكان لا بد من تشغيلها على أودو 19.'],
+  solution:['عقود تشغيل بقوائم أسعار لكل نوع بلاغ، قابلة للاستيراد من الإكسل، حسب المنطقة والمدينة في السعودية.','استقبال البلاغات واستيرادها من منصة العميل، ثم أوامر عمل لفرق الفنيين مع صور قبل وبعد.','مستخلصات أعمال لكل فترة بخطوة اعتماد من العميل، مع العكس، وإنشاء فاتورة العميل منها.','اتفاقيات وطلبات استئجار ويوميات للمعدات والعمالة المستأجرة، ومطابقتها مع فواتير الموردين.','مخازن العُدد والأطقم والحركات وسجل العهدة لكل عامل، وصرف المواد، والمخالصة الشهرية للفنيين.','حوافز إنتاج تُصرف فقط على البلاغات التي قبلها العميل، واختيارياً المغلقة خلال الـ SLA فقط.','فحص الجاهزية للمستندات الناقصة أو التي قاربت على الانتهاء للفنيين والمركبات والموردين.','تقارير: الالتزام بالـ SLA حسب الحي، وتكلفة الاستئجار لكل مورد، والتكاليف غير الموزعة، وأرصدة العُدد والعهد، مع مستندات قابلة للطباعة وترجمة عربية كاملة.'],
+  steps:[['العقد','أسعار لكل نوع بلاغ'],['استقبال البلاغ','من منصة العميل'],['أمر العمل','فريق وصور ومدة SLA'],['المستخلص','اعتماد العميل'],['الفاتورة','للعميل']],
+  tech:'تطبيق مخصص على أودو 19 مبني على المراسلات والموارد البشرية والأسطول والمنتجات والمحاسبة: نحو 3,700 سطر بايثون في أكثر من 50 نموذجاً، ومعالجات، وتقارير SQL، ومهام مجدولة، ومجموعات صلاحيات، وتقارير طباعة QWeb، وملف ترجمة عربي. منقول من تطبيق electrical_works على ERPNext برخصة MIT.'},
+  'trucki':{title:'نقليات: إدارة النقل الثقيل بالشاحنات، منقول من ERPNext إلى أودو 19',
+  sum:'تطبيق كامل لعمليات النقل أُعيد بناؤه على أودو 19 من تطبيق Trucki على ERPNext: العقود والرحلات والوقود والميزان وهامش ربح كل رحلة.',
+  problem:['شركة النقل الثقيل تحتاج إلى التسعير حسب المسار والوزن، وتشغيل الرحلات، ومعرفة ما حققته كل رحلة فعلاً.','كان تطبيق Trucki يغطي ذلك على ERPNext، ولم يكن هناك ما يعادله لتشغيل العمل نفسه على أودو 19.'],
+  solution:['عقود العملاء وقوائم الأسعار تحمل السعر المتفق عليه لكل مسار، واختيارياً لكل نوع مقطورة، مع قواعد الميزان والأرضيات.','أمر الرحلة يحمل طلب العميل، وكل رحلة هي رأس شاحنة واحد مع مقطورته وسائقه، ولها سير عمل خاص.','مصروفات الرحلة وسجلات الوقود والميزان وسلف السائقين ومطالبات البضائع كلها مرتبطة بالرحلة.','الإيراد والتكلفة والهامش تُحسب في كل رحلة من السعر والوزن المستحق والأرضيات والتكاليف المؤكدة.','مبني على تطبيق الأسطول في أودو: رؤوس الشاحنات، والمقطورات، وربط الرأس بالمقطورة، والسائقون، والإطارات، والمستندات، والأعطال.','صلاحيات مشغّل ومدير، وترقيم تلقائي للمستندات، ولوحة معلومات للعمليات، وأداة لتحميل بيانات تجريبية، وترجمة عربية كاملة.'],
+  steps:[['العقد','السعر لكل مسار'],['أمر الرحلة','طلب العميل'],['الرحلة','شاحنة ومقطورة وسائق'],['التكاليف','وقود ومصروفات وميزان'],['الهامش','الإيراد ناقص التكلفة']],
+  tech:'تطبيق مخصص على أودو 19 مبني على الأسطول وجهات الاتصال والمراسلات والمحاسبة: نحو 2,000 سطر برمجي، ولوحة معلومات، وتسلسلات ترقيم، ومهام مجدولة، ومجموعات صلاحيات، وملف ترجمة عربي.'},
+ 'industry-rollouts':{title:'تطبيق أودو 19 لأربعة قطاعات',
+  sum:'تجهيز وتوثيق تطبيقات قطاعية جاهزة على أودو 19 للمستشفيات والمقاولات والعقارات والنقل بالشاحنات، مع أدلة مستخدم بلغتين وبيانات تجريبية.',
+  problem:['التطبيقات القطاعية في منظومة أودو تُثبَّت في دقائق، لكن يصعب على العميل تقييمها أو اعتمادها: قواعد بيانات فارغة، ولا دليل بالعربية، ودورات عمل غير واضحة.'],
+  solution:['تثبيت التطبيقات وإعدادها على خادم أودو 19: إدارة المستشفيات وإدارة المقاولات من TechKhedut، والعقارات من Terabits Technolab، وتطبيق نقليات الذي نقلته.','كتابة أدلة مستخدم بالعربية والإنجليزية تشرح للموظفين الشاشات ودورات العمل الفعلية لكل تطبيق، وتوضح بصراحة أي سلوك غير واضح.','كتابة سكريبتات بيانات تجريبية قابلة للتكرار تملأ قاعدة البيانات بمرضى ومشاريع وعقارات ورحلات واقعية، ليرى العميل النظام يعمل من اليوم الأول.'],
+  steps:[['التثبيت','خادم أودو 19'],['الإعداد','حسب كل قطاع'],['بيانات تجريبية','بسكريبتات قابلة للتكرار'],['الأدلة','بالعربية والإنجليزية']],
+  tech:'التطبيقات الخارجية ملك لأصحابها (رخصة OPL-1) ولا تُنشر هنا. دوري: التثبيت والإعداد، وسكريبتات بايثون للبيانات التجريبية عبر Odoo shell، وأدلة المستخدم.'},
+ 'credit-limit-approval':{title:'موافقة الحد الائتماني على أوامر البيع',
+  sum:'عروض الأسعار التي تتجاوز الحد الائتماني للعميل تتوقف وتنتظر فريق المالية، بدلاً من تأكيدها وشحنها.',
+  problem:['كان بإمكان المبيعات تأكيد طلبات لعملاء استنفدوا حدهم الائتماني.','لم تكن المالية تعلم إلا بعد التسليم، حين يكون المبلغ قد أصبح في خطر.','لم يكن هناك سجل لمن سمح بطلب يتجاوز الحد.'],
+  solution:['عند حفظ عرض السعر يُقارن إجماليه بالحد الائتماني للعميل.','إذا تجاوزه ينتقل الطلب إلى مرحلة جديدة هي موافقة المالية، ولا تستطيع المبيعات تأكيده.','يراجعه مستخدم من المالية ويضغط اعتماد عرض السعر، فيتأكد الطلب.','الطلبات ضمن الحد تمر بالدورة العادية دون أي خطوة إضافية.'],
+  steps:[['عرض السعر','تنشئه المبيعات'],['فحص الائتمان','الإجمالي مقابل الحد'],['موافقة المالية','عند التجاوز فقط'],['تأكيد','باعتماد المالية']],
+  tech:'وراثة sale.order: إضافة مرحلة finance_approval، وتعديل create و action_confirm، وزر اعتماد في شاشة الطلب.'},
+ 'customer-approval':{title:'اعتماد العملاء الجدد من المالية',
+  sum:'العملاء والموردون الجدد يبقون غير نشطين حتى يراجعهم فريق المالية ويعتمدهم، فلا يتعامل أحد مع حساب لم يُراجع.',
+  problem:['كان بإمكان أي شخص إنشاء عميل والبيع له فوراً.','لم يكن للمالية رأي في الحسابات التي تُفتح.'],
+  solution:['جهات الاتصال الجديدة تبدأ في مرحلة موافقة المالية وتبقى مؤرشفة.','يُضاف مديرو المحاسبة كمتابعين تلقائياً ويصلهم إشعار.','فقط مستخدمو مجموعة مدير المحاسبة يمكنهم ضغط اعتماد العميل / المورد أو إلغاء أرشفة جهة الاتصال.'],
+  steps:[['جهة اتصال جديدة','من المبيعات أو المشتريات'],['موافقة المالية','غير نشطة، مع إشعار'],['معتمد','تفعّله المالية']],
+  tech:'وراثة res.partner: مرحلة اعتماد، وتحقق من مجموعة مدير المحاسبة، وتعديل زر الأرشفة.'},
+ 'mrp-journal-entries':{title:'القيود اليومية من أوامر التصنيع',
+  sum:'زر ذكي في أوامر التصنيع وعملياتها يفتح القيود اليومية المرتبطة بضغطة واحدة، مع عددها على الزر.',
+  problem:['كان المحاسبون يبحثون في القيود بالمرجع ليعرفوا تكلفة أمر التصنيع.','الإنتاج والمالية ينظران إلى الأمر نفسه من مكانين مختلفين.'],
+  solution:['زر ذكي في أمر التصنيع يعرض عدد القيود المرتبطة به.','الزر نفسه في عمليات التصنيع يجد الأمر المرتبط ويفتح قيوده.','إذا لم تُرحَّل قيود بعد، تظهر للمستخدم رسالة واضحة بدلاً من قائمة فارغة.'],
+  steps:[['العملية','مرحلة إنتاج'],['أمر التصنيع','بالمطابقة مع المصدر'],['القيود اليومية','بالمطابقة مع المرجع']],
+  tech:'وراثة mrp.production ونموذج عمليات التصنيع؛ أعداد محسوبة وإجراءات نوافذ مفلترة على account.move.'},
+ 'sales-order-lines':{title:'سطور أوامر البيع وتقرير عرض السعر',
+  sum:'سطور الطلب مضبوطة على طريقة عمل فريق المبيعات: ترقيم تلقائي، وحقول تكلفة وسعر محمية، وصورة المنتج في عرض السعر المطبوع.',
+  problem:['كان موظفو المبيعات يغيّرون أسعاراً وتكاليف لا ينبغي لهم لمسها.','عروض الأسعار المطبوعة بلا أرقام سطور ولا صور منتجات طلبها العملاء.','العملاء الجدد يُنشأون بلا مندوب مبيعات أو دولة أو مدينة.'],
+  solution:['تأخذ السطور رقماً تسلسلياً تلقائياً يكمل من آخر رقم.','التكلفة والتكلفة التقديرية وسعر الوحدة والضرائب للقراءة فقط إلا لمجموعة مخصصة.','يمكن لكل سطر أن يحمل صورته الخاصة، وإلا تظهر صورة المنتج في ملف عرض السعر.','العملاء الجدد يأخذون المستخدم الحالي كمندوب مبيعات، ودولته ومدينته افتراضياً.','اختيار قائد فريق المبيعات يربط المستخدم بالفريق تلقائياً.'],
+  steps:[['العميل','بيانات افتراضية'],['سطور الطلب','مرقمة وحقول محمية'],['ملف عرض السعر','مع صور السطور']],
+  tech:'وراثة sale.order.line و res.partner و crm.team؛ مجموعة صلاحيات، والتحكم في الحقول عبر fields_get، وقالب تقرير QWeb.'}
+ }
+};
+
+const IND=[
+ {ic:'<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4" fill="none" stroke="#e0b43a" stroke-width="3"/><path d="M24 17v18M15 26h18" stroke="#e0b43a" stroke-width="5" stroke-linecap="round"/></svg>',
+  en:{t:'Hospital management',by:'App by TechKhedut · tk_hospital_management',can:['Patients, appointments and confirmation emails','Cases, prescriptions, medicine intake and pharmacy','Surgeries, room admission and room management','Medical reports, lab tests, vaccinations and diseases','Doctors, nurses, therapists and support staff','Patient invoices, maintenance and a live dashboard'],did:'Installed and configured on Odoo 19 for a client, loaded demo data, wrote the Arabic and English user guide.'},
+  ar:{t:'إدارة المستشفيات',by:'تطبيق من TechKhedut · tk_hospital_management',can:['المرضى والمواعيد ورسائل تأكيد الموعد','الحالات والوصفات الطبية وصرف الأدوية والصيدلية','العمليات الجراحية وتنويم المرضى وإدارة الغرف','التقارير الطبية والتحاليل والتطعيمات والأمراض','الأطباء والممرضون والمعالجون وطاقم الدعم','فواتير المرضى والصيانة ولوحة معلومات مباشرة'],did:'تثبيت وإعداد على أودو 19 لعميل، وتحميل بيانات تجريبية، وكتابة دليل المستخدم بالعربية والإنجليزية.'}},
+ {ic:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36M12 40V20l12-8 12 8v20" fill="none" stroke="#e0b43a" stroke-width="3" stroke-linejoin="round"/><path d="M20 40V28h8v12M30 6h10v8" fill="none" stroke="#e0b43a" stroke-width="3"/></svg>',
+  en:{t:'Construction management',by:'App by TechKhedut · tk_construction_management',can:['Projects, sub-projects and a Gantt plan','BOQ, rate analysis and budgets with approval','Project phases (WBS) and work orders with timesheets','Material requests to purchase or internal transfer','Sub-contracts for equipment, labour and overheads, with quality checks','Progress (RA) billing to the customer'],did:'Implemented on Odoo 19 for a client: roles for manager, department, site engineer and QC, demo data and a bilingual user guide.'},
+  ar:{t:'إدارة المقاولات',by:'تطبيق من TechKhedut · tk_construction_management',can:['المشاريع والمشاريع الفرعية وخطة جانت','جداول الكميات (BOQ) وتحليل الأسعار والميزانيات مع الاعتماد','مراحل المشروع (WBS) وأوامر العمل مع سجلات الوقت','طلبات المواد إلى الشراء أو التحويل الداخلي','عقود الباطن للمعدات والعمالة والمصاريف مع فحص الجودة','المستخلصات (فواتير الإنجاز) للعميل'],did:'تنفيذ على أودو 19 لعميل: صلاحيات للمدير والقسم ومهندس الموقع والجودة، وبيانات تجريبية، ودليل مستخدم بلغتين.'}},
+ {ic:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 22 24 9l16 13" fill="none" stroke="#e0b43a" stroke-width="3" stroke-linejoin="round"/><path d="M13 19v21h22V19" fill="none" stroke="#e0b43a" stroke-width="3"/><circle cx="24" cy="29" r="4" fill="none" stroke="#e0b43a" stroke-width="3"/><path d="M24 33v7" stroke="#e0b43a" stroke-width="3"/></svg>',
+  en:{t:'Real estate',by:'App by Terabits Technolab · real_estate_bits',can:['Regions, worksites, projects and property units','Property bookings','Rental and ownership (sale) contracts','Installment schedules, invoicing and payments','Maintenance through repair orders','Broker and sales commissions, CRM link and dashboard'],did:'Implemented on Odoo 19 for a client: configured the sales and leasing flows, loaded demo data and wrote the user guide.'},
+  ar:{t:'العقارات',by:'تطبيق من Terabits Technolab · real_estate_bits',can:['المناطق والمواقع والمشاريع والوحدات العقارية','حجز الوحدات','عقود الإيجار والتمليك (البيع)','جداول الأقساط والفوترة والتحصيل','الصيانة عبر أوامر الإصلاح','عمولات الوسطاء والمبيعات، والربط مع إدارة العملاء، ولوحة معلومات'],did:'تنفيذ على أودو 19 لعميل: إعداد دورات البيع والتأجير، وتحميل بيانات تجريبية، وكتابة دليل المستخدم.'}}
+];
+const MODS=[
+ {n:'Customer-Credit-Limit-Check-Amount',v:'Odoo',s:'built',en:'Stops sales orders over the customer credit limit until finance approves; new customers need finance approval.',ar:'يوقف أوامر البيع التي تتجاوز الحد الائتماني حتى موافقة المالية، والعملاء الجدد يحتاجون اعتماد المالية.'},
+ {n:'custom_edit_tasks',v:'Odoo',s:'built',en:'Numbered order lines, locked cost and price fields, line images on the quotation, customer defaults, sales team leaders.',ar:'ترقيم سطور الطلب، وقفل حقول التكلفة والسعر، وصور السطور في عرض السعر، وبيانات افتراضية للعملاء، وقادة فرق المبيعات.'},
+ {n:'some_tasks',v:'Odoo',s:'built',en:'Credit limit approval, customer approval, and journal entry buttons on manufacturing orders and operations.',ar:'موافقة الحد الائتماني، واعتماد العملاء، وأزرار القيود اليومية في أوامر التصنيع وعملياته.'},
+ {n:'electrical_works',v:'Odoo 19',s:'port',en:'Electrical and street-light works: platform tasks, work orders with photos, statements, hire, tools, incentives, SLA reports. Ported from ERPNext.',ar:'الأعمال الكهربائية وأعمدة الإنارة: بلاغات المنصة، وأوامر العمل بالصور، والمستخلصات، والاستئجار، والعُدد، والحوافز، وتقارير الـ SLA. منقول من ERPNext.'},
+ {n:'trucki',v:'Odoo 19',s:'port',en:'Heavy truck transport: contracts, trips, fuel, weighbridge, claims and the margin of every trip. Ported from ERPNext.',ar:'النقل الثقيل بالشاحنات: العقود والرحلات والوقود والميزان والمطالبات وهامش كل رحلة. منقول من ERPNext.'},
+ {n:'tk_hospital_management',v:'Odoo 19',s:'impl',en:'Hospital: patients, appointments, cases, pharmacy, surgeries, rooms, invoices. App by TechKhedut.',ar:'المستشفيات: المرضى والمواعيد والحالات والصيدلية والعمليات والغرف والفواتير. تطبيق من TechKhedut.'},
+ {n:'tk_construction_management',v:'Odoo 19',s:'impl',en:'Construction: BOQ, budgets, WBS, work orders, material requests, sub-contracts, progress billing. App by TechKhedut.',ar:'المقاولات: جداول الكميات والميزانيات والمراحل وأوامر العمل وطلبات المواد وعقود الباطن والمستخلصات. تطبيق من TechKhedut.'},
+ {n:'real_estate_bits',v:'Odoo 19',s:'impl',en:'Real estate: properties, bookings, rental and sale contracts, installments, commissions. App by Terabits Technolab.',ar:'العقارات: الوحدات والحجوزات وعقود الإيجار والبيع والأقساط والعمولات. تطبيق من Terabits Technolab.'}
+];
+const ST={built:['Built by me','من تطويري'],port:['Ported by me','نقلته بنفسي'],impl:['Implemented for clients','نفذته لعملاء']};
+const REPOS=[
+ {n:'Customer-Credit-Limit-Check-Amount',en:'Credit limit approval for sales orders and new customers.',ar:'موافقة الحد الائتماني لأوامر البيع والعملاء الجدد.'},
+ {n:'custom_edit_tasks',en:'Sales order line and quotation report customizations.',ar:'تخصيصات سطور أوامر البيع وتقرير عرض السعر.'},
+ {n:'some_tasks',en:'Credit limit, customer approval and manufacturing journal entries.',ar:'الحد الائتماني واعتماد العملاء وقيود التصنيع.'},
+ {n:'portfolio',en:'The source of this website.',ar:'كود هذا الموقع.'},
+ {n:'abdallahaboelhamed',en:'My GitHub profile README.',ar:'ملف التعريف على GitHub.'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='en';try{if(localStorage.getItem('lang')==='ar')L='ar'}catch(e){}
+const A=()=>L==='ar';
+const tg=t=>A()&&AR.tags[t]||t;
+const U={back:'← All projects',prob:'The problem',built:'What I built',flow:'How the flow runs',hood:'Under the hood',code:'View code on GitHub',demo:'Ask for a demo',similar:'Discuss a similar project',more:'Read the case →',did:'My part:',open:'Open on GitHub →',all:'All repositories',allp:'Everything on my GitHub profile.'};
+const UA={back:'→ كل المشاريع',prob:'المشكلة',built:'ما بنيته',flow:'كيف تسير الدورة',hood:'من الداخل',code:'عرض الكود على GitHub',demo:'اطلب عرضاً تجريبياً',similar:'ناقش مشروعاً مشابهاً',more:'اقرأ الحالة ←',did:'دوري:',open:'افتح على GitHub ←',all:'كل المستودعات',allp:'كل ما على حسابي في GitHub.'};
+const u=k=>A()?UA[k]:U[k];
+const CASES=P.filter(p=>p.id!=='industry-rollouts');
+const tr=p=>A()?{...p,...AR.p[p.id]}:p;
+const meta=p=>p.tags.map(t=>esc(tg(t[0]))).join(' · ');
+const F=['All','Sales','Accounting','Manufacturing','Fleet','Field service'];
+let cur='All';
+const $=id=>document.getElementById(id);
+const GI='<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.6 0 0 3.6 0 8c0 3.5 2.3 6.5 5.5 7.6.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8.6-.2 1.3-.3 2-.3s1.4.1 2 .3c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.6 3.9.3.3.5.8.5 1.5v2.2c0 .2.1.5.6.4C13.7 14.5 16 11.5 16 8c0-4.4-3.6-8-8-8z"/></svg>';
+function render(){
+ $('filters').innerHTML=F.map(f=>`<button type="button" id="f-${f.toLowerCase().replace(/ /g,'-')}" data-f="${f}" aria-pressed="${f===cur}">${esc(tg(f))}</button>`).join('');
+ $('cards').innerHTML=CASES.filter(p=>cur==='All'||p.tags.some(t=>t[0]===cur)).map(tr).map(p=>`<a class="card" href="#${p.id}"><span class="meta">${meta(p)}</span><h3>${esc(p.title)}</h3><p>${esc(p.sum)}</p><span class="more">${u('more')}</span></a>`).join('');
+ $('ind').innerHTML=IND.map(x=>{const d=A()?x.ar:x.en;return `<article class="ic">${x.ic}<div><h3>${esc(d.t)}</h3><p class="by">${esc(d.by)}</p></div><ul>${d.can.map(c=>`<li>${esc(c)}</li>`).join('')}</ul><p class="did"><b>${u('did')}</b> ${esc(d.did)}</p></article>`}).join('');
+ $('mods').innerHTML=MODS.map(m=>`<div class="mod"><div><code>${esc(m.n)}</code><small>${esc(tg(m.v))}</small></div><p>${esc(A()?m.ar:m.en)}</p><span class="st ${m.s}">${ST[m.s][A()?1:0]}</span></div>`).join('');
+ $('repo-list').innerHTML=REPOS.map(r=>`<a class="repo" href="${GH+r.n}" target="_blank" rel="noopener"><b>${GI}${esc(r.n)}</b><p>${esc(A()?r.ar:r.en)}</p><span>${u('open')}</span></a>`).join('')+`<a class="repo all" href="https://github.com/abdallahaboelhamed?tab=repositories" target="_blank" rel="noopener"><b>${GI}${u('all')}</b><p>${u('allp')}</p><span>${u('open')}</span></a>`;
+}
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.f;render();$(b.id).focus()});
+function route(keep){
+ const id=location.hash.slice(1),p0=CASES.find(x=>x.id===id);
+ document.body.classList.toggle('detail',!!p0);
+ if(!p0){const el=!keep&&id&&$(id);if(el)el.scrollIntoView();return}
+ const p=tr(p0);
+ $('project').innerHTML=`<a class="back" href="#work">${u('back')}</a>
+ <div class="ph"><span class="meta">${meta(p)}</span><h1>${esc(p.title)}</h1><p class="sum">${esc(p.sum)}</p></div>
+ <div class="pg"><div><h2>${u('prob')}</h2><ul>${p.problem.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+ <div><h2>${u('built')}</h2><ul>${p.solution.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
+ <div class="flow"><h2>${u('flow')}</h2><ol class="steps">${p.steps.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol></div>
+ <p class="tech"><b>${u('hood')}</b>${esc(p.tech)}</p>
+ <div class="pl">${p.repo?`<a class="btn gold" href="${GH+p.repo}" target="_blank" rel="noopener">${u('code')}</a>`:`<a class="btn gold" href="#contact">${u('demo')}</a>`}<a class="btn" href="#contact">${u('similar')}</a></div>`;
+ if(!keep)window.scrollTo(0,0);
+}
+const M={en:['New quotation saved','Checking total against the credit limit…','Over the limit: waiting for finance','Finance approved: order confirmed','Invoice posted: 3 journal entries'],ar:['تم حفظ عرض سعر جديد','مقارنة الإجمالي بالحد الائتماني…','تجاوز الحد: بانتظار المالية','وافقت المالية: تم تأكيد الطلب','تم ترحيل الفاتورة: 3 قيود يومية']};
+const stg=[...$('stg').children],meter=$('meter'),bar=meter.firstElementChild,act=$('so-act'),tot=$('tot-row');
+let step=0;
+function show(s){
+ step=s;
+ stg.forEach((el,i)=>el.classList.toggle('on',i===(s<2?0:s===2?1:2)));
+ const pc=s===0?0:125;bar.style.width=Math.min(pc,100)+'%';$('pct').textContent=pc+'%';
+ meter.classList.toggle('over',s>=1&&s<=2);tot.classList.toggle('bad',s>=1&&s<=2);
+ act.classList.toggle('go',s===2);
+ $('je').textContent=s===4?'3':'0';
+ $('msg').textContent=M[L][s];
+}
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(still)show(2);else{show(0);setInterval(()=>show((step+1)%5),2400)}
+const TX=[...document.querySelectorAll('[data-ar]')];
+TX.forEach(el=>el.dataset.en=el.innerHTML);
+function setLang(l){
+ L=l;const ar=A();
+ document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';
+ TX.forEach(el=>el.innerHTML=ar?el.dataset.ar:el.dataset.en);
+ $('l-en').setAttribute('aria-pressed',!ar);$('l-ar').setAttribute('aria-pressed',ar);
+ document.title=ar?'عبدالله · مستشار ERP':'Abdallah ERP consultant';
+ try{localStorage.setItem('lang',l)}catch(e){}
+ render();route(true);show(step);
+}
+$('l-en').addEventListener('click',()=>setLang('en'));
+$('l-ar').addEventListener('click',()=>setLang('ar'));
+window.addEventListener('hashchange',()=>route());
+setLang(L);route();
+const av=$('avatar');
+function initials(){const d=document.createElement('div');d.className='avatar';d.textContent='A';av.replaceWith(d)}
+av.addEventListener('error',initials);
+if(av.complete&&!av.naturalWidth)initials();
+
+}
+</script>
+</body>
+</html>
